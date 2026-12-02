@@ -61,14 +61,14 @@
     "@elysiajs/html": "^1.4.0",
     "elysia": "^1.4.28",
     "typescript": "6.0.2",
-    "vite": "npm:@voidzero-dev/vite-plus-core@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac",
-    "vite-plus": "0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac"
+    "vite": "npm:@voidzero-dev/vite-plus-core@0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8",
+    "vite-plus": "0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8"
   },
   "peerDependencies": {
     "elysia": "^1.4.0"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac"
+    "vite": "npm:@voidzero-dev/vite-plus-core@0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8"
   },
   "packageManager": "bun@1.3.11"
 }
